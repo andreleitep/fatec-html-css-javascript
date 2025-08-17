@@ -1,0 +1,23 @@
+body {
+  padding: 25px;
+}
+p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 140%;
+}
+a {
+  display: block;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 140%;
+  padding: 7px;
+  color: red;
+}
+#titulo {
+  font-family: cursive;
+  color: aliceblue;
+  background-color: rgb(0, 132, 255);
+  border-radius: 10px;
+  border: 3px solid;
+  border-color: black;
+  text-align: center;
+}
